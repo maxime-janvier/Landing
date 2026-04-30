@@ -1,0 +1,18 @@
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 30px 40px;
+}
+.card {
+  flex-basis: 300px;
+  flex-grow: 1;
+  border-radius: 16px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+.card-dark { background-color: #1d1d1f; }
+.card-dark h3 { color: white; }
+.card-dark p  { color: rgba(255,255,255,0.7); }
+.card-light { background-color: white; }

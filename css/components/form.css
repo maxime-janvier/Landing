@@ -1,0 +1,19 @@
+.form-section {
+  width: 340px;
+  margin: 20px auto 40px auto;
+  background-color: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  text-align: center;
+}
+.form-section input {
+  display: block;
+  width: 100%;
+  padding: 10px 14px;
+  margin: 10px 0px;
+  border: 1px solid rgba(0,0,0,0.2);
+  border-radius: 8px;
+  font-size: 15px;
+  box-sizing: border-box;
+}
